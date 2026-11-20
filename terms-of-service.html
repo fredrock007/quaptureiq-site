@@ -1,0 +1,136 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f8f7ff"><meta name="description" content="QuaptureIQ Terms of Service, purchases and acceptable use."><link rel="icon" href="assets/quaptureiq-icon.png"><title>Terms of Service | QuaptureIQ</title><style>
+    :root {
+      color-scheme: light;
+      --ink: #17213d;
+      --muted: #59647c;
+      --violet: #6546cf;
+      --violet-dark: #4d32ad;
+      --cyan: #12aeca;
+      --line: #e7e7f2;
+      --surface: #fff;
+      --soft: #f4f1ff;
+      --shadow: 0 18px 56px rgba(42, 35, 92, .09);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      background-color: #f8f7ff;
+      background-image: linear-gradient(rgba(250,249,255,.9), rgba(250,251,255,.94)), url("assets/quaptureiq-surface.webp");
+      background-size: cover, 100% auto;
+      background-position: center top;
+      background-repeat: no-repeat, repeat-y;
+      font: 16px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--violet-dark); text-underline-offset: .2em; }
+    a:hover { color: #382386; }
+    a:focus-visible { outline: 3px solid #7bd7e5; outline-offset: 4px; border-radius: 4px; }
+    .skip-link {
+      position: absolute; top: .75rem; left: .75rem; z-index: 10;
+      transform: translateY(-160%); padding: .65rem 1rem; border-radius: .7rem;
+      color: #fff; background: var(--ink); font-weight: 700;
+    }
+    .skip-link:focus { transform: translateY(0); }
+    .site-header {
+      width: min(100% - 2rem, 1120px); min-height: 88px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between; gap: 1.5rem;
+      border-bottom: 1px solid rgba(92, 83, 151, .12);
+    }
+    .brand { display: inline-flex; align-items: center; min-width: 0; }
+    .brand img { display: block; width: clamp(170px, 25vw, 250px); height: auto; }
+    .header-nav { display: flex; align-items: center; gap: .5rem; }
+    .header-nav a {
+      padding: .62rem .9rem; border-radius: 999px; color: var(--ink);
+      font-size: .92rem; font-weight: 650; text-decoration: none;
+    }
+    .header-nav a:hover { background: rgba(255,255,255,.78); color: var(--violet-dark); }
+    .header-nav .nav-cta {
+      color: #fff; background: linear-gradient(105deg, #7250df, #5f55d9 55%, #17afd0);
+      box-shadow: 0 7px 18px rgba(101, 70, 207, .2);
+    }
+    .header-nav .nav-cta:hover { color: #fff; filter: brightness(1.05); }
+    .page { width: min(100% - 2rem, 1120px); margin: 0 auto; padding: clamp(2.5rem, 6vw, 5rem) 0 2rem; }
+    .hero { max-width: 780px; margin-bottom: 2.25rem; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: .55rem; margin: 0 0 .85rem;
+      color: var(--violet-dark); font-size: .77rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase;
+    }
+    .eyebrow::before { content: ""; width: 1.6rem; height: 2px; border-radius: 9px; background: linear-gradient(90deg, var(--violet), var(--cyan)); }
+    h1 { max-width: 760px; margin: 0; font-size: clamp(2.25rem, 6vw, 4rem); line-height: 1.08; letter-spacing: -.045em; }
+    .hero-copy { max-width: 670px; margin: 1rem 0 0; color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.22rem); line-height: 1.65; }
+    .hero-note {
+      display: flex; align-items: center; gap: .85rem; width: fit-content; max-width: 100%;
+      margin-top: 1.5rem; padding: .75rem 1rem; border: 1px solid rgba(116, 100, 187, .14);
+      border-radius: 1rem; background: rgba(255,255,255,.75); box-shadow: 0 8px 22px rgba(49, 41, 106, .05);
+      color: #454e67; font-size: .92rem;
+    }
+    .hero-note img { width: 2.25rem; height: 2.25rem; object-fit: contain; flex: 0 0 auto; }
+    .hero-note strong { color: var(--ink); }
+    .layout { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 1.35rem; align-items: start; }
+    .contents, .policy {
+      border: 1px solid rgba(224, 224, 239, .9); border-radius: 1.4rem;
+      background: rgba(255,255,255,.91); box-shadow: var(--shadow); backdrop-filter: blur(12px);
+    }
+    .contents { position: sticky; top: 1.25rem; padding: 1.25rem; }
+    .contents h2 { margin: 0 0 .8rem; font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; color: #68718a; }
+    .contents ul { display: grid; gap: .18rem; margin: 0; padding: 0; list-style: none; }
+    .contents a { display: block; padding: .56rem .65rem; border-radius: .68rem; color: #4d5871; font-size: .9rem; font-weight: 600; text-decoration: none; }
+    .contents a:hover { color: var(--violet-dark); background: #f3f0ff; }
+    .contents .delete-link { margin-top: .7rem; padding-top: .9rem; border-top: 1px solid var(--line); }
+    .policy { min-width: 0; padding: clamp(1.35rem, 4vw, 3rem); }
+    .policy-section { padding: 0 0 1.6rem; scroll-margin-top: 1.5rem; }
+    .policy-section + .policy-section { padding-top: 1.5rem; border-top: 1px solid var(--line); }
+    .section-heading { display: flex; align-items: center; gap: .8rem; margin: 0 0 .75rem; }
+    .section-index {
+      display: grid; place-items: center; width: 2rem; height: 2rem; flex: 0 0 2rem;
+      border: 1px solid #e2dcff; border-radius: .7rem; color: var(--violet-dark);
+      background: linear-gradient(145deg, #f5f1ff, #ecfbff); font-size: .76rem; font-weight: 800;
+    }
+    h2 { margin: 0; font-size: clamp(1.08rem, 2vw, 1.28rem); line-height: 1.35; letter-spacing: -.015em; }
+    p { margin: .72rem 0; color: var(--muted); }
+    ul { margin: .65rem 0 0; padding-left: 1.3rem; color: var(--muted); }
+    li { margin: .42rem 0; padding-left: .2rem; }
+    li::marker { color: var(--violet); }
+    .delete-callout {
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+      margin-top: 1.7rem; padding: 1.1rem 1.2rem; border: 1px solid #dbd4ff;
+      border-radius: 1rem; background: linear-gradient(110deg, #f4efff, #effbff);
+    }
+    .delete-callout p { margin: 0; color: #4d5871; font-size: .93rem; }
+    .delete-callout a { flex: 0 0 auto; padding: .65rem .95rem; border-radius: .75rem; color: #fff; background: var(--violet); font-size: .9rem; font-weight: 750; text-decoration: none; }
+    .delete-callout a:hover { background: var(--violet-dark); }
+    .site-footer {
+      width: min(100% - 2rem, 1120px); margin: 0 auto; padding: 1.5rem 0 2.25rem;
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+      border-top: 1px solid rgba(92, 83, 151, .12); color: #69728a; font-size: .88rem;
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 1rem; }
+    .footer-links a { color: #59647c; font-weight: 600; }
+    @media (max-width: 760px) {
+      .site-header { min-height: 76px; }
+      .brand img { width: 168px; }
+      .header-nav { gap: .15rem; }
+      .header-nav a { padding: .5rem .62rem; font-size: .84rem; }
+      .layout { grid-template-columns: 1fr; }
+      .contents { position: static; padding: 1rem; }
+      .contents ul { display: flex; flex-wrap: wrap; gap: .35rem; }
+      .contents a { padding: .45rem .65rem; background: #f7f5ff; }
+      .contents .delete-link { width: 100%; margin-top: .35rem; padding-top: .65rem; border-top: 1px solid var(--line); }
+      .policy { padding: 1.25rem; }
+      .site-footer { align-items: flex-start; flex-direction: column; }
+    }
+    @media (max-width: 430px) {
+      .site-header { width: min(100% - 1.2rem, 1120px); gap: .3rem; }
+      .brand img { width: 142px; }
+      .header-nav a { padding: .45rem .5rem; font-size: .77rem; }
+      .page, .site-footer { width: min(100% - 1.2rem, 1120px); }
+      .delete-callout { align-items: flex-start; flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    }
+  </style></head><body><a class="skip-link" href="#main-content">Skip to terms</a><header class="site-header"><a class="brand" href="index.html"><img src="assets/quaptureiq-logo.webp" alt="QuaptureIQ — Capture. Understand. Answer."></a><nav class="header-nav" aria-label="Main navigation"><a href="index.html">Support</a><a class="nav-cta" href="privacy.html">Privacy policy</a></nav></header><main class="page" id="main-content"><section class="hero"><p class="eyebrow">Legal &amp; support</p><h1>QuaptureIQ Terms of Service</h1><p class="hero-copy">Understand the conditions of using QuaptureIQ, including AI learning tools, subscriptions, answer credits and rewarded advertisements.</p><div class="hero-note"><img src="assets/quaptureiq-icon.png" alt=""><span><strong>Last updated: 20 November 2026</strong><br>Read these terms before using the service.</span></div></section><div class="layout"><nav class="contents" aria-label="Terms contents"><h2>On this page</h2><ul><li><a href="#service">About these terms</a></li><li><a href="#eligibility">Eligibility and young users</a></li><li><a href="#ai">AI answers and learning</a></li><li><a href="#account">Accounts and acceptable use</a></li><li><a href="#subscriptions">Subscriptions</a></li><li><a href="#credits">Answer credits and top-ups</a></li><li><a href="#ads">Rewarded advertisements</a></li><li><a href="#refunds">Refunds and billing support</a></li><li><a href="#privacy">Privacy and account deletion</a></li><li><a href="#availability">Availability and changes</a></li><li><a href="#law">Applicable law and contact</a></li></ul></nav><article class="policy"><section class="policy-section" id="service"><div class="section-heading"><span class="section-index" aria-hidden="true">01</span><h2>About these terms</h2></div><p>QuaptureIQ is an AI-assisted learning service provided by FredRock, South Africa. These terms apply to use of the app and associated services. By using the service you agree to these terms, subject to your mandatory legal rights.</p></section><section class="policy-section" id="eligibility"><div class="section-heading"><span class="section-index" aria-hidden="true">02</span><h2>Eligibility and young users</h2></div><p>If you are below the age at which you can independently agree to these terms under applicable law, use the service only with permission and supervision of a parent or legal guardian. Purchases by minors require appropriate authorization.</p></section><section class="policy-section" id="ai"><div class="section-heading"><span class="section-index" aria-hidden="true">03</span><h2>AI answers and learning</h2></div><p>Answers, explanations, diagram labels and other generated content may be incorrect or incomplete. Verify important information against reliable sources and your teacher’s guidance. Do not rely on the app for medical, legal, financial or safety-critical decisions. Follow your institution’s academic integrity rules.</p></section><section class="policy-section" id="account"><div class="section-heading"><span class="section-index" aria-hidden="true">04</span><h2>Accounts and acceptable use</h2></div><p>Keep your credentials secure. Upload only material you have permission to share. Do not upload unlawful content, infringe intellectual property or privacy rights, abuse the service, circumvent credit limits, manipulate rewards or interfere with its security. You retain your rights in your uploads and permit processing as needed to deliver the requested service.</p></section><section class="policy-section" id="subscriptions"><div class="section-heading"><span class="section-index" aria-hidden="true">05</span><h2>Subscriptions</h2></div><p>Where offered, subscription prices, billing intervals, benefits and renewal terms are displayed before purchase. Google Play processes Android purchases. Auto-renewing subscriptions renew unless cancelled before renewal. Manage or cancel subscriptions in Google Play under Payments &amp; subscriptions. Cancellation normally stops future renewals; access continues for the paid period, subject to applicable law and the purchase terms.</p></section><section class="policy-section" id="credits"><div class="section-heading"><span class="section-index" aria-hidden="true">06</span><h2>Answer credits and top-ups</h2></div><p>Where offered, top-ups are one-time purchases of in-app answer credits. Credits are for use within QuaptureIQ, are not money and cannot be exchanged for cash or transferred to other users. The quantity, price and any applicable usage or validity conditions are disclosed before purchase. Contact support if purchased credits are not delivered or are incorrectly deducted.</p></section><section class="policy-section" id="ads"><div class="section-heading"><span class="section-index" aria-hidden="true">07</span><h2>Rewarded advertisements</h2></div><p>Where available, users may voluntarily watch an advertisement in exchange for the reward shown before viewing. Rewards depend on successful completion and verification. Ad availability may vary. Do not manipulate ad interactions or reward verification. Advertising is subject to applicable consent and age-related restrictions.</p></section><section class="policy-section" id="refunds"><div class="section-heading"><span class="section-index" aria-hidden="true">08</span><h2>Refunds and billing support</h2></div><p>Google Play purchases are subject to applicable Google Play billing and refund procedures and mandatory consumer protections. Request eligible refunds through Google Play or contact our support team for assistance. Nothing in these terms excludes statutory cancellation, refund or other consumer rights.</p></section><section class="policy-section" id="privacy"><div class="section-heading"><span class="section-index" aria-hidden="true">09</span><h2>Privacy and account deletion</h2></div><p>See our <a href="privacy.html">Privacy Policy</a> for information about data handling and our <a href="delete-account.html">account deletion instructions</a>. Deleting an account or uninstalling the app does not automatically cancel a Google Play subscription; manage subscriptions separately in Google Play.</p></section><section class="policy-section" id="availability"><div class="section-heading"><span class="section-index" aria-hidden="true">10</span><h2>Availability and changes</h2></div><p>Features may change or be temporarily unavailable. We may suspend access for serious misuse or security concerns, subject to applicable law. We will provide notice of material changes where required. Nothing in these terms limits liability or remedies that cannot lawfully be limited.</p></section><section class="policy-section" id="law"><div class="section-heading"><span class="section-index" aria-hidden="true">11</span><h2>Applicable law and contact</h2></div><p>These terms are governed by South African law, without depriving consumers of mandatory protections applicable in their jurisdiction. For questions, billing issues or complaints, email <a href="mailto:quaptureiq.reviewer@gmail.com">quaptureiq.reviewer@gmail.com</a>.</p></section></article></div></main><footer class="site-footer"><span>© QuaptureIQ · Terms of Service</span><nav class="footer-links"><a href="index.html">Support home</a><a href="privacy.html">Privacy policy</a><a href="delete-account.html">Account deletion</a></nav></footer></body></html>
